@@ -1,0 +1,20 @@
+{
+  "name": "ai-expense-tracker",
+  "displayName": "AI Expense Tracker by BlynkAI",
+  "version": "1.0.0",
+  "description": "Track income and expenses in your personal ledger. Record a purchase, find transactions by date, and compare spending by currency. Edit or permanently delete a single selected entry. Requires a linked Tally AI ledger from BlynkAI.\n\nTry asking\n• How much did I spend last week?\n• Show my five most recent expenses.\n• Record a CNY 25 lunch expense today.",
+  "author": {
+    "name": "Alexander Carter",
+    "email": "support@blynkai.app",
+    "url": "https://tally.blynkai.app/"
+  },
+  "homepage": "https://tally.blynkai.app/",
+  "privacyPolicyUrl": "https://tally.blynkai.app/privacy/",
+  "supportUrl": "https://tally.blynkai.app/connect/",
+  "keywords": [
+    "expense-tracker",
+    "income",
+    "personal-finance",
+    "bookkeeping"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "expense-tracker": {
+      "type": "http",
+      "url": "https://api.incubator.blynkai.app/v1/ledger/mcp"
+    }
+  }
+}
