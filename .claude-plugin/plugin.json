@@ -1,7 +1,7 @@
 {
-  "name": "ai-expense-tracker",
-  "displayName": "AI Expense Tracker by BlynkAI",
-  "version": "1.0.0",
+  "name": "dingcents",
+  "displayName": "DingCents – AI Expense Tracker",
+  "version": "1.0.1",
   "description": "Track income and expenses in your personal ledger. Record a purchase, find transactions by date, and compare spending by currency. Edit or permanently delete a single selected entry. Requires a linked Tally AI ledger from BlynkAI.\n\nTry asking\n• How much did I spend last week?\n• Show my five most recent expenses.\n• Record a CNY 25 lunch expense today.",
   "author": {
     "name": "Alexander Carter",

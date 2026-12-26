@@ -1,6 +1,6 @@
-# AI Expense Tracker by BlynkAI
+# DingCents – AI Expense Tracker
 
-Connect [Tally AI](https://tally.blynkai.app/) to Claude to track personal income and expenses. This plugin works with a single linked ledger. It cannot access bank accounts or transfer funds.
+DingCents connects Claude to your [Tally AI](https://tally.blynkai.app/) ledger from BlynkAI to track personal income and expenses. This plugin works with a single linked ledger. It cannot access bank accounts or transfer funds.
 
 ## Connect
 
